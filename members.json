@@ -1537,7 +1537,7 @@
   },
   {
     "name": "Kevin Hern",
-    "chamber": "rep",
+    "chamber": "sen",
     "state": "OK",
     "party": "Republican"
   },
@@ -3192,12 +3192,6 @@
     "party": "Democrat"
   },
   {
-    "name": "Alan Armstrong",
-    "chamber": "sen",
-    "state": "OK",
-    "party": "Republican"
-  },
-  {
     "name": "Clay Fuller",
     "chamber": "rep",
     "state": "GA",
@@ -3232,5 +3226,11 @@
     "chamber": "rep",
     "state": "CA",
     "party": "Democrat"
+  },
+  {
+    "name": "Mark Tedford",
+    "chamber": "rep",
+    "state": "OK",
+    "party": "Republican"
   }
 ]
