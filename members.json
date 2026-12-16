@@ -3144,12 +3144,6 @@
     "party": "Republican"
   },
   {
-    "name": "Jon Husted",
-    "chamber": "sen",
-    "state": "OH",
-    "party": "Republican"
-  },
-  {
     "name": "Ashley Moody",
     "chamber": "sen",
     "state": "FL",
@@ -3232,5 +3226,11 @@
     "chamber": "rep",
     "state": "OK",
     "party": "Republican"
+  },
+  {
+    "name": "Sherrod Brown",
+    "chamber": "sen",
+    "state": "OH",
+    "party": "Democrat"
   }
 ]
