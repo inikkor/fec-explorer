@@ -1500,12 +1500,6 @@
     "party": "Republican"
   },
   {
-    "name": "Jimmy Gomez",
-    "chamber": "rep",
-    "state": "CA",
-    "party": "Democrat"
-  },
-  {
     "name": "John Curtis",
     "chamber": "sen",
     "state": "UT",
@@ -1954,12 +1948,6 @@
     "chamber": "rep",
     "state": "CA",
     "party": "Democrat"
-  },
-  {
-    "name": "Lauren Boebert",
-    "chamber": "rep",
-    "state": "CO",
-    "party": "Republican"
   },
   {
     "name": "Katherine Cammack",
